@@ -243,9 +243,9 @@ const PROJECTS = [
 
 /* Foto untuk jalur geser horizontal "Galeri Aktivitas" (rasio 16:10) */
 const GALLERY = [
-  {
-    image: "assets/galeri-osis.webp",
-    caption: "Dokumentasi Kegiatan OSIS Sekbid 9"
+   {
+    image: "assets/galeri-event.webp",
+    caption: "Dokumentasi Event Di Sekolah"
   },
  
   {
@@ -254,7 +254,7 @@ const GALLERY = [
   },
   {
     image: "assets/galeri-parfum.webp",
-    caption: "Pengembangan Mockup RE PARFUM"
+    caption: "Pengembangan Produk RE PARFUM"
   },
   {
     image: "assets/galeri-desain.webp",
