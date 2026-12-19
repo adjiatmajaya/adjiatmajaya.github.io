@@ -207,12 +207,12 @@ const PROJECTS = [
       "assets/smart-doc5.webp",
     ],
     summary:
-      "Perakitan jam pintar berbasis mikrokontroler ESP32-S3 penampil waktu dan tanggal langsung, lengkap dengan eksplorasi desain casing plywood untuk meja kerja.",
+      "mengikuti lomba di UNMUL pada tahun 2024/2025 dengan 2 guru pembimbing, dan berhasil mendapatkan juara 1 tingkan Provonsi Kaltim, dengan merakit sebuah alat pendeteksi asap pintar yang terhunung dengan telegram secara realtime.",
     highlights: [
-      "Diprogram menggunakan Arduino IDE dan diuji langsung sebagai perangkat meja harian.",
-      "Konsep casing kayu lapis memadukan tekstur natural dengan setup meja bernuansa gelap."
+      "Diprogram menggunakan Arduino IDE dan diuji secara langsung.",
+      "Konsep yang sederhana, dan pemecah masalah di sebuah sekolah yang di dalam kamar mandinya tidak terdapat cctv."
     ],
-    tools: ["ESP32-S3", "Arduino IDE"],
+    tools: ["ESP32", "Arduino IDE"],
     link: ""
   }
 
