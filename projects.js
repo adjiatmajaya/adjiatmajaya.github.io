@@ -1,0 +1,283 @@
+/* =========================================================
+   DATA PORTOFOLIO — Muhamad ADJI ATMAJAYA (JAYA)
+   Di 2027+, cukup tambah entri baru di PROJECTS / GALLERY /
+   EXPERIENCES tanpa perlu mengubah index.html atau style.css.
+   ========================================================= */
+
+const PROFILE = {
+  fullName: "Muhamad Adji Atmajaya",
+  nickname: "Jaya",
+  role: "Visual Designer, Dokumentasi & Creative Tech",
+  tagline:
+    "Selamat datang di website portofolio saya. Merangkum karya identitas visual, dokumentasi media, dan eksperimen teknologi kreatif.",
+  location: "Samarinda",
+  timezone: "Asia/Makassar",
+  // Simpan foto profilmu di folder assets/ dengan nama di bawah (rasio 4:5 atau 1:1)
+  photo: "assets/foto-profil.webp",
+  // Ganti dengan email aktif khusus karya/kolaborasi kamu
+  email: "muhamadadjiatmajaya@gmail.com",
+  aboutParagraphs: [
+    "Saya Muhamad Adji Atmajaya (Jaya), pelajar kelas XI IPAS di SMA Negeri 6 Samarinda dan pengurus OSIS Seksi Bidang 9 (IT, media, dokumentasi, dan publikasi). Saya terbiasa menggabungkan desain grafis yang rapi dengan alur produksi media untuk kebutuhan organisasi sekolah, proyek kewirausahaan, hingga komunitas lokal.",
+    "Saya menyukai gaya visual yang minimalis, bersih, dan tidak pasaran dengan pencahayaan natural. Di luar desain dan videografi, saya juga mengerjakan proyek perangkat keras berbasis ESP32-S3 dan Arduino Uno sebagai langkah awal menuju minat kuliah Ilmu Komputer (Full Stack Development & Cyber Security)."
+  ],
+  // Ganti URL dengan akun aktif milikmu (hapus baris yang tidak dipakai)
+  socials: [
+    { key: "github", label: "GitHub", url: "https://github.com/adjiatmajaya" },
+    { key: "instagram", label: "Instagram", url: "https://instagram.com/adjiatmajaya" },
+    { key: "youtube", label: "YouTube — Payung Literasi", url: "https://www.youtube.com/" },
+    { key: "email", label: "Email", url: "muhamadadjiatmajaya@gmail.com" }
+  ]
+};
+
+const PROJECTS = [
+
+{
+    id: "Koordinator Tim PDD",
+    year: "2025",
+    category: "Media",
+    title: "Koordinator PDD",
+    role: "Sound Enginering dan Operator Videotron",
+    image: "assets/perpis1-bpsdm.webp",
+    images: [
+      "assets/foto1-bpsdm.webp",
+	  "assets/foto2-bpsdm.webp",
+	  "assets/foto3-bpsdm.webp",
+	  "assets/foto4-bpsdm.webp",
+      "assets/perpis1-bpsdm.webp",
+	  "assets/perpis2-bpsdm.webp",
+	  "assets/perpis3-bpsdm.webp",
+	  "assets/perpis4-bpsdm.webp",
+	  "assets/perpis5-bpsdm.webp",
+	  "assets/perpis6-bpsdm.webp"
+    ],
+    summary:
+      "Pendalaman skills dan pengalaman dalam bidang operator dan monitoring di lapangan dan juga berhasil mengapai kerjasama tim yang sangat kuat, dengan gaya kepemimpinan yang tegas dan tidak bertele-tele",
+    highlights: [
+      "Desainer dan editor vidio bumper.",
+      "Koordinator PDD saat perpisahan di gedung BPSDM.",
+	  "Operator vidiotron dan Soundman saat perpisahan di gedung BPSDM.",
+	  "Mensetup livestriming di OBS dan di siarkan secara realtime."
+    ],
+    tools: ["Ashley", "Baretone"],
+    link: ""
+  },
+
+  {
+    id: "brand-parfum-dual-scent",
+    year: "2026",
+    category: "Branding",
+    title: "Identitas Brand Parfum — RE PARFUM",
+   role: "Brand Strategy & Packaging",
+    image: "assets/parfum-logo.webp",
+    images: [
+      "assets/parfum-logo.webp",
+      "assets/parfum-kaos.webp",
+      "assets/parfum-botol.webp",
+      "assets/parfum-dus.webp"
+    ],
+    summary:
+      "Pengembangan merek parfum pelajar bersama Yusuf dan Lutpi dengan konsep dual-scent Morning Rush dan Garden Party serta sistem kode warna kemasan.",
+    highlights: [
+      "Varian unggulan: Morning Rush (Aqua Di Gio × Dunhill Blue) dan Garden Party (Anggur × Scandal).",
+      "Perencanaan transisi botol dari 50ml menuju botol Lacoste 30ml dengan sumber bibit offline."
+    ],
+    tools: ["Affinity", "Canva", "Lightroom"],
+    link: ""
+  },
+  {
+    id: "logo-toko-plastik-bayujaya",
+    year: "2026",
+    category: "Branding",
+    title: "Logo Klasik Toko Plastik Bayu Jaya",
+    role: "Visual Identity Designer",
+    image: "assets/logo-toko.webp",
+    images: [
+      "assets/logo-toko.webp",
+      "assets/kaos-toko.webp",
+      "assets/benner-toko.webp",
+      "assets/pov1-toko.webp",
+	  "assets/pov2-toko.webp",
+	  "assets/pov3-toko.webp",
+	  ],
+    summary:
+      "Perancangan ulang identitas visual bergaya klasik dan tegas untuk usaha toko plastik keluarga agar konsisten dipakai di media cetak maupun digital.",
+    highlights: [
+      "Siap diterapkan pada sablon kaos, spanduk toko, hingga ikon aplikasi kasir.",
+      "Mengutamakan keterbacaan huruf dari jarak jauh dengan karakter tidak pasaran."
+    ],
+    tools: ["Affinity", "Canva"],
+    link: ""
+  },
+  
+  {
+    id: "jersey-excellence",
+    year: "2026",
+    category: "Apparel",
+    title: "Desain Jersey Kelas — EXCELLENCE",
+    role: "Apparel Mockup Designer",
+    image: "assets/jersey-logo.webp",
+    images: [
+      "assets/jersey-logo.webp",
+      "assets/jersey-Kiper.webp",
+      "assets/jersey-pemain.webp"
+    ],
+    summary:
+      "Desain jersey angkatan 36 kelas XI-E bertuliskan EXCELLENCE yang disusun dengan proporsi tipografi seimbang agar tetap relevan dipakai hingga kelas XII.",
+    highlights: [
+      "Menghindari ornamen musiman supaya identitas kelas tetap rapi dipakai jangka panjang.",
+      "Penyelarasan kontras teks utama dan subteks agar tidak terkesan berlebihan."
+    ],
+    tools: ["Affinity", "Canva"],
+    link: ""
+  },
+  {
+    id: "liwoku-pkwu",
+    year: "2026",
+    category: "Branding",
+    title: "Proposal & Kemasan Bento LIWOKU",
+    role: "Packaging & Co-Author",
+   image: "assets/liwoku-logo.webp",
+    images: [
+      "assets/liwoku-logo.webp",
+      "assets/liwoku-kaos.webp",
+      "assets/liwoku-bento.webp"
+    ],
+    summary:
+      "Rancangan visual kemasan bento dan penyusunan proposal bisnis kuliner (Nasi Hangat, Ayam Woku, Cah Kangkung) untuk proyek PKWU.",
+    highlights: [
+      "Mockup kemasan dibuat bersih dan informatif untuk mendukung presentasi kelompok.",
+      "Memadukan konsep kuliner rumahan dengan penyajian modern."
+    ],
+    tools: ["Affinity", "Canva", "MS Word"],
+    link: ""
+  },
+  {
+    id: "radio-komunitas",
+    year: "2026",
+    category: "Apparel",
+    title: "Identitas, Bumper & PDL Komunitas Radio",
+    role: "Graphic & Motion Designer",
+    image: "assets/radio-pdl.webp",
+    summary:
+      "Paket desain terpadu untuk komunitas radio amatir lokal meliputi logo, animasi intro/outro video, hingga mockup 4 sisi seragam lapangan PDL/PDH.",
+    highlights: [
+      "Menyediakan tampilan depan, belakang, dan kedua lengan sebagai acuan konveksi.",
+      "Animasi bumper singkat dibuat agar tampilan video komunitas lebih konsisten."
+    ],
+    tools: ["Affinity", "CapCut", "Filmora 13"],
+    link: ""
+  },
+  {
+    id: "payung-literasi",
+    year: "2026",
+    category: "Media",
+    title: "Klip Podcast Vertikal 9:16 — Payung Literasi",
+    role: "Video Editor & Producer",
+    image: "assets/payung-literasi.webp",
+    summary:
+      "Produksi konten video pendek vertikal untuk kanal Payung Literasi di YouTube, Instagram, dan TikTok dengan ritme potongan yang nyaman diikuti penonton.",
+    highlights: [
+      "Diedit secara manual di Filmora agar tempo visual dan teks lebih natural.",
+      "Sebelumnya turut mengeksplorasi alur animasi paper-cutout 2D dengan Remotion, ffmpeg, dan Whisper."
+    ],
+    tools: ["CapCut", "Canva", "Filmora 13"],
+    link: ""
+  },
+  
+  {
+    id: "smart-clock-esp32",
+    year: "2026",
+    category: "Hardware",
+    title: "Prototipe Smart Clock ESP32-S3",
+    role: "Hardware Prototyping",
+    image: "assets/esp32-clock.webp",
+    summary:
+      "Perakitan jam pintar berbasis mikrokontroler ESP32-S3 penampil waktu dan tanggal langsung, lengkap dengan eksplorasi desain casing plywood untuk meja kerja.",
+    highlights: [
+      "Diprogram menggunakan Arduino IDE dan diuji langsung sebagai perangkat meja harian.",
+      "Konsep casing kayu lapis memadukan tekstur natural dengan setup meja bernuansa gelap."
+    ],
+    tools: ["ESP32-S3", "Arduino IDE"],
+    link: ""
+  }
+
+  /* =======================================================
+     TEMPLATE PROYEK BARU 2027+
+     Hapus tanda komentar di bawah untuk menambahkan karya baru.
+     Tombol filter tahun "2027" otomatis muncul sendiri.
+     =======================================================
+  ,
+  {
+    id: "nama-proyek-2027",
+    year: "2027",
+    category: "Branding",
+    title: "Judul Proyek Baru 2027",
+    role: "Peran Kamu",
+    image: "assets/proyek-2027.webp",
+    summary:
+      "Penjelasan singkat 1-2 kalimat mengenai tujuan proyek dan hasil akhirnya.",
+    highlights: [
+      "Poin pencapaian pertama.",
+      "Detail teknis atau proses kedua."
+    ],
+    tools: ["Affinity", "Canva"],
+    link: ""
+  }
+  */
+];
+
+/* Foto untuk jalur geser horizontal "Galeri Aktivitas" (rasio 16:10) */
+const GALLERY = [
+  {
+    image: "assets/galeri-osis.webp",
+    caption: "Dokumentasi Kegiatan OSIS Sekbid 9"
+  },
+ 
+  {
+    image: "assets/galeri-esp32.webp",
+    caption: "Eksperimen Perakitan ESP32-S3"
+  },
+  {
+    image: "assets/galeri-parfum.webp",
+    caption: "Pengembangan Mockup RE PARFUM"
+  },
+  {
+    image: "assets/galeri-desain.webp",
+    caption: "Proses Desain & Penyusunan Layout"
+  }
+];
+
+const EXPERIENCES = [
+  {
+    period: "2025 — 2026",
+    type: "Organisasi",
+    role: "Pengurus OSIS — Seksi Bidang 9",
+    organization: "SMA Negeri 6 Samarinda",
+    description:
+      "Menangani bidang IT, media, dokumentasi, dan publikasi kegiatan sekolah sejak kelas X, termasuk perancangan materi visual dan alur liputan event."
+  },
+  {
+    period: "2026",
+    type: "Bisnis Pelajar",
+    role: "Identitas Visual & Produksi Brand Parfum",
+    organization: "RE PARFUM (bersama Yusuf & Lutpi)",
+    description:
+      "Mengembangkan konsep varian dual-scent (Morning Rush dan Garden Party), kemasan botol 50ml ke 30ml, serta desain identitas visual produk."
+  },
+  {
+    period: "2026",
+    type: "Komunitas",
+    role: "Kreator Visual & Administrasi Lingkungan",
+    organization: "RT 10 & Komunitas Radio Amatir Lokal",
+    description:
+      "Menyusun notulen rapat dan poster jadwal jaga pos RT 10 serta membuat logo, bumper video, dan mockup seragam PDL/PDH untuk komunitas radio."
+  },
+  {
+    period: "2025 — 2028",
+    type: "Pendidikan",
+    role: "Kelas XI IPAS (Kimia, Biologi, Sosiologi)",
+    organization: "SMA Negeri 6 Samarinda",
+    description:
+      "Berencana melanjutkan studi di bidang Ilmu Komputer dengan fokus pengembangan perangkat lunak Full Stack dan Cyber Security."
+  }
+];

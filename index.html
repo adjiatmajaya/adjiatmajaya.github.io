@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Dasar -->
+  <title>M. Adji Atmajaya (Jaya) — Visual Designer, Dokumentasi &amp; Creative Tech</title>
+  <meta name="description" content="Portofolio resmi M. Adji Atmajaya (Jaya) dari Samarinda. Karya desain grafis, branding, mockup apparel, dokumentasi video, serta proyek mikrokontroler ESP32-S3.">
+  <meta name="author" content="M. Adji Atmajaya">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f1722">
+
+  <!-- Ganti URL setelah online (contoh: https://adjiatmajaya.my.id/) -->
+  <link rel="canonical" href="https://adjiatmajaya.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="M. Adji Atmajaya (Jaya) — Portofolio">
+  <meta property="og:description" content="Visual Designer, Dokumentasi &amp; Creative Tech dari Samarinda. Kumpulan karya branding, apparel, media, dan teknologi kreatif.">
+  <meta property="og:url" content="https://adjiatmajaya.github.io/">
+  <meta property="og:image" content="https://adjiatmajaya.github.io/assets/og-cover.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="M. Adji Atmajaya (Jaya) — Portofolio">
+  <meta name="twitter:description" content="Visual Designer, Dokumentasi &amp; Creative Tech dari Samarinda.">
+  <meta name="twitter:image" content="https://adjiatmajaya.github.io/assets/og-cover.jpg">
+
+  <!-- Favicon Monogram Jaya -->
+  <link rel="icon" type="image/png" href="assets/logo-jaya-icon.png">
+
+  <!-- Font Utama: Plus Jakarta Sans (konsisten agar mata nyaman membaca) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data Google (Schema.org Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "M. Adji Atmajaya",
+    "alternateName": ["Muhamad Adji Atmajaya", "Adji Atmajaya", "Jaya"],
+    "url": "https://adjiatmajaya.github.io/",
+    "jobTitle": "Visual Designer & Creative Tech Student",
+    "description": "Pelajar SMA Negeri 6 Samarinda dan pengurus OSIS Seksi Bidang 9 dengan fokus pada desain grafis, branding, dokumentasi media, dan teknologi kreatif.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Samarinda",
+      "addressRegion": "Kalimantan Timur",
+      "addressCountry": "ID"
+    },
+    "affiliation": {
+      "@type": "EducationalOrganization",
+      "name": "SMA Negeri 6 Samarinda"
+    },
+    "knowsAbout": [
+      "Graphic Design",
+      "Brand Identity",
+      "Apparel Mockup",
+      "Photography and Videography",
+      "ESP32-S3",
+      "Arduino IDE"
+    ],
+    "sameAs": [
+      "https://github.com/adjiatmajaya",
+      "https://instagram.com/adjiatmajaya"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <!-- Header Navigasi (Nama Kiri — Monogram Tengah — Menu Kanan) -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand-name" href="#top" id="brand-name">M. Adji Atmajaya</a>
+
+      <a class="brand-emblem" href="#top" aria-label="Logo Jaya">
+        <img src="assets/logo-jaya-icon.png" alt="Logo Jaya">
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="#top">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#karya">Karya</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#pengalaman">Pengalaman</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section 2 Kolom (Teks Kiri — Foto Profil Kanan) -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-greeting-row">
+            <span class="hero-greeting" id="hero-greeting">Halo semua, saya</span>
+            <span class="hero-clock" id="wita-clock">Samarinda · WITA</span>
+          </div>
+
+          <h1 class="hero-name" id="hero-name">M. Adji Atmajaya</h1>
+          <p class="hero-role" id="hero-role">Visual Designer, Dokumentasi &amp; Creative Tech</p>
+          <p class="hero-tagline" id="hero-tagline">
+            Selamat datang di website portofolio saya. Tempat merangkum karya identitas visual, dokumentasi media, dan eksperimen teknologi kreatif.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-contact-btn" href="mailto:halo@adjiatmajaya.my.id">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"/>
+                <path d="M22 2 11 13"/>
+              </svg>
+              <span>Hubungi Saya</span>
+            </a>
+            <a class="btn btn-ghost" href="#karya">Lihat Karya</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-col">
+          <div class="hero-photo-frame" id="hero-photo-wrap">
+            <img
+              id="hero-photo"
+              src="assets/foto-profil.webp"
+              alt="Foto profil M. Adji Atmajaya (Jaya)"
+            >
+            <div class="photo-fallback" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M5 20a7 7 0 0 1 14 0"/>
+              </svg>
+              <span class="photo-fallback-title">Foto Profil</span>
+              <span class="photo-fallback-hint">assets/foto-profil.webp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Saya + Social Media (2 Kolom Berdampingan) -->
+    <section class="section" id="tentang">
+      <div class="container">
+        <h2 class="section-heading">Tentang Saya</h2>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <h3 class="about-subheading">Sekilas Tentang Saya</h3>
+            <div id="about-paragraphs"></div>
+          </div>
+
+          <aside class="social-card" aria-label="Media sosial dan kontak cepat">
+            <h3 class="social-card-title">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+              </svg>
+              <span>Social Media</span>
+            </h3>
+            <p class="social-card-desc">Mari terhubung untuk kolaborasi proyek desain, dokumentasi, atau diskusi teknologi:</p>
+            <div class="social-icons" id="social-icons"></div>
+            <button class="copy-email-mini" id="copy-email-btn" type="button">
+              <span id="copy-email-label">Salin alamat email</span>
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek Terpilih (Grid 2 Kolom Teratur) -->
+    <section class="section" id="karya">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <h2 class="section-heading">Proyek Terpilih</h2>
+            <p class="section-subtitle" id="project-count">Memuat daftar proyek...</p>
+          </div>
+
+          <div class="filter-wrap" role="region" aria-label="Filter proyek">
+            <div class="filter-group" id="filter-categories"></div>
+            <div class="filter-group" id="filter-years"></div>
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid"></div>
+
+        <p class="empty-state" id="empty-state" hidden>
+          Belum ada proyek pada filter ini.
+        </p>
+      </div>
+    </section>
+
+    <!-- Galeri Aktivitas (Geser Horizontal) -->
+    <section class="section" id="galeri">
+      <div class="container">
+        <div class="section-head-row gallery-head">
+          <div>
+            <h2 class="section-heading">Galeri Aktivitas</h2>
+            <p class="section-subtitle">Cuplikan dokumentasi kegiatan, produksi visual, dan perakitan perangkat.</p>
+          </div>
+
+          <div class="gallery-controls" aria-label="Kontrol geser galeri">
+            <button class="gallery-arrow" id="gallery-prev" type="button" aria-label="Geser galeri ke kiri">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <button class="gallery-arrow" id="gallery-next" type="button" aria-label="Geser galeri ke kanan">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="gallery-track" id="gallery-track"></div>
+      </div>
+    </section>
+
+    <!-- Pengalaman & Pendidikan (Kartu Lebar Horizontal) -->
+    <section class="section" id="pengalaman">
+      <div class="container">
+        <h2 class="section-heading">Pengalaman &amp; Pendidikan</h2>
+        <div class="experience-list" id="experience-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footer-copy">&copy; 2026 M. Adji Atmajaya (Jaya) — Samarinda, Kalimantan Timur.</p>
+      <a class="footer-email" id="footer-email" href="mailto:halo@adjiatmajaya.my.id">halo@adjiatmajaya.my.id</a>
+    </div>
+  </footer>
+
+  <!-- Tombol Bundar Kembali ke Atas -->
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Kembali ke atas">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"/>
+      <polyline points="5 12 12 5 19 12"/>
+    </svg>
+  </button>
+
+  <!-- Modal Detail Proyek -->
+  <div
+    class="modal"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-dialog" role="document">
+      <button class="modal-close" id="modal-close-btn" type="button" aria-label="Tutup detail proyek">&times;</button>
+
+      <div class="modal-media" id="modal-media"></div>
+
+      <div class="modal-body">
+        <p class="modal-meta" id="modal-meta"></p>
+        <h3 class="modal-title" id="modal-title">Judul Proyek</h3>
+        <p class="modal-role" id="modal-role"></p>
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+        <div class="modal-tools" id="modal-tools"></div>
+        <div class="modal-link-wrap" id="modal-link-wrap"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Urutan wajib: projects.js dulu, lalu script.js -->
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
