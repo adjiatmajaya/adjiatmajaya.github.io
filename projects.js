@@ -36,7 +36,7 @@ const PROJECTS = [
     year: "2025",
     category: "Media",
     title: "Koordinator PDD",
-    role: "Sound Enginering dan Operator Videotron",
+    role: "Sound Engineering dan Operator Videotron",
     image: "assets/perpis1-bpsdm.webp",
     images: [
       "assets/foto1-bpsdm.webp",
@@ -134,7 +134,7 @@ const PROJECTS = [
     id: "liwoku-pkwu",
     year: "2026",
     category: "Branding",
-    title: "Proposal & Kemasan Bento LIWOKU",
+    title: "Kemasan Bento LIWOKU",
     role: "Packaging & Co-Author",
    image: "assets/liwoku-logo.webp",
     images: [
@@ -152,22 +152,30 @@ const PROJECTS = [
     link: ""
   },
   {
-    id: "radio-komunitas",
-    year: "2026",
-    category: "Apparel",
-    title: "Identitas, Bumper & PDL Komunitas Radio",
-    role: "Graphic & Motion Designer",
-    image: "assets/radio-pdl.webp",
-    summary:
-      "Paket desain terpadu untuk komunitas radio amatir lokal meliputi logo, animasi intro/outro video, hingga mockup 4 sisi seragam lapangan PDL/PDH.",
-    highlights: [
-      "Menyediakan tampilan depan, belakang, dan kedua lengan sebagai acuan konveksi.",
-      "Animasi bumper singkat dibuat agar tampilan video komunitas lebih konsisten."
+    id: "sound-engineering",
+    year: "2025",
+    category: "Media",
+    title: "Sound Engineering",
+    role: "Mixing Audio Live Event",
+   image: "assets/sound-doc1.webp",
+    images: [
+      "assets/sound-doc1.webp",
+      "assets/sound-doc2.webp",
+      "assets/sound-doc3.webp",
+      "assets/sound-doc4.webp"
     ],
-    tools: ["Affinity", "CapCut", "Filmora 13"],
+    summary:
+      "Sebagai sound enginering di SMA Negeri 6 Samarinda dan selalu di percaya dalam setiap event yang di adakan di sekolah dan di luar sekolah.",
+    highlights: [
+      "Menangani mixing audio live event serta menjaga keseimbangan suara vokal dan instrumen agar tetap jernih selama acara.",
+      "Melakukan pengecekan sistem suara (soundcheck) dan berkoordinasi dengan panitia maupun pengisi acara sebelum kegiatan dimulai.",
+      "Sigap melakukan troubleshooting teknis di lapangan, seperti mengatasi feedback, gangguan mikrofon, dan kendala jalur kabel."
+    ],
+    tools: ["Quween Speaker", "Baretone", "Ashley"],
     link: ""
   },
-  {
+  
+  /* {
     id: "payung-literasi",
     year: "2026",
     category: "Media",
@@ -182,15 +190,22 @@ const PROJECTS = [
     ],
     tools: ["CapCut", "Canva", "Filmora 13"],
     link: ""
-  },
+  }, */
   
   {
-    id: "smart-clock-esp32",
-    year: "2026",
+    id: "smart-detector-esp32",
+    year: "2025",
     category: "Hardware",
-    title: "Prototipe Smart Clock ESP32-S3",
+    title: "Prototipe Smart Detector Smoke",
     role: "Hardware Prototyping",
-    image: "assets/esp32-clock.webp",
+    image: "assets/smart-prototipe.webp",
+    images: [
+      "assets/smart-doc1.webp",
+      "assets/smart-doc2.webp",
+      "assets/smart-doc3.webp",
+      "assets/smart-doc4.webp",
+      "assets/smart-doc5.webp",
+    ],
     summary:
       "Perakitan jam pintar berbasis mikrokontroler ESP32-S3 penampil waktu dan tanggal langsung, lengkap dengan eksplorasi desain casing plywood untuk meja kerja.",
     highlights: [
