@@ -23,8 +23,8 @@ const PROFILE = {
   // Ganti URL dengan akun aktif milikmu (hapus baris yang tidak dipakai)
   socials: [
     { key: "github", label: "GitHub", url: "https://github.com/adjiatmajaya" },
-    { key: "instagram", label: "Instagram", url: "https://instagram.com/adjiatmajaya" },
-    { key: "youtube", label: "YouTube — Payung Literasi", url: "https://www.youtube.com/" },
+    { key: "instagram", label: "Instagram", url: "https://www.instagram.com/jay_jin_jun" },
+    { key: "youtube", label: "YouTube — Payung Literasi", url: "https://www.youtube.com/@PAYUNGLITERASI-JAYA" },
     { key: "email", label: "Email", url: "muhamadadjiatmajaya@gmail.com" }
   ]
 };
@@ -39,11 +39,11 @@ const PROJECTS = [
     role: "Sound Engineering dan Operator Videotron",
     image: "assets/perpis1-bpsdm.webp",
     images: [
+      "assets/perpis1-bpsdm.webp",
       "assets/foto1-bpsdm.webp",
 	  "assets/foto2-bpsdm.webp",
 	  "assets/foto3-bpsdm.webp",
 	  "assets/foto4-bpsdm.webp",
-      "assets/perpis1-bpsdm.webp",
 	  "assets/perpis2-bpsdm.webp",
 	  "assets/perpis3-bpsdm.webp",
 	  "assets/perpis4-bpsdm.webp",
@@ -55,11 +55,11 @@ const PROJECTS = [
     highlights: [
       "Desainer dan editor vidio bumper.",
       "Koordinator PDD saat perpisahan di gedung BPSDM.",
-	  "Operator vidiotron dan Soundman saat perpisahan di gedung BPSDM.",
+	  "Operator videotron dan Soundman saat perpisahan di gedung BPSDM.",
 	  "Mensetup livestriming di OBS dan di siarkan secara realtime."
     ],
     tools: ["Ashley", "Baretone"],
-    link: ""
+    link: "https://maps.app.goo.gl/V9cRAefrKucVcTXd7"
   },
 
   {
@@ -82,7 +82,7 @@ const PROJECTS = [
       "Perencanaan transisi botol dari 50ml menuju botol Lacoste 30ml dengan sumber bibit offline."
     ],
     tools: ["Affinity", "Canva", "Lightroom"],
-    link: ""
+    link: "https://www.instagram.com/re.prfum/"
   },
   {
     id: "logo-toko-plastik-bayujaya",
@@ -106,7 +106,7 @@ const PROJECTS = [
       "Mengutamakan keterbacaan huruf dari jarak jauh dengan karakter tidak pasaran."
     ],
     tools: ["Affinity", "Canva"],
-    link: ""
+    link: "https://maps.app.goo.gl/zaGRFTLoSmAXRNvm9"
   },
   
   {
@@ -122,19 +122,19 @@ const PROJECTS = [
       "assets/jersey-pemain.webp"
     ],
     summary:
-      "Desain jersey angkatan 36 kelas XI-E bertuliskan EXCELLENCE yang disusun dengan proporsi tipografi seimbang agar tetap relevan dipakai hingga kelas XII.",
+      "Desain jersey kelas XI-E bertuliskan EXCELLENCE yang disusun dengan proporsi tipografi seimbang agar tetap relevan dipakai hingga kelas XII.",
     highlights: [
       "Menghindari ornamen musiman supaya identitas kelas tetap rapi dipakai jangka panjang.",
       "Penyelarasan kontras teks utama dan subteks agar tidak terkesan berlebihan."
     ],
     tools: ["Affinity", "Canva"],
-    link: ""
+    link: "https://www.instagram.com/elevonthegrass"
   },
   {
     id: "liwoku-pkwu",
     year: "2026",
     category: "Branding",
-    title: "Kemasan Bento LIWOKU",
+    title: "Nasi Bento — LIWOKU",
     role: "Packaging & Co-Author",
    image: "assets/liwoku-logo.webp",
     images: [
@@ -165,7 +165,7 @@ const PROJECTS = [
       "assets/sound-doc4.webp"
     ],
     summary:
-      "Sebagai sound enginering di SMA Negeri 6 Samarinda dan selalu di percaya dalam setiap event yang di adakan di sekolah dan di luar sekolah.",
+      "Sebagai sound enginnering di SMA Negeri 6 Samarinda dan selalu di percaya dalam setiap event yang di adakan di sekolah dan di luar sekolah.",
     highlights: [
       "Menangani mixing audio live event serta menjaga keseimbangan suara vokal dan instrumen agar tetap jernih selama acara.",
       "Melakukan pengecekan sistem suara (soundcheck) dan berkoordinasi dengan panitia maupun pengisi acara sebelum kegiatan dimulai.",
@@ -175,22 +175,29 @@ const PROJECTS = [
     link: ""
   },
   
-  /* {
+  {
     id: "payung-literasi",
     year: "2026",
     category: "Media",
-    title: "Klip Podcast Vertikal 9:16 — Payung Literasi",
+    title: "Cliper Podcast — Payung Literasi",
     role: "Video Editor & Producer",
-    image: "assets/payung-literasi.webp",
+    image: "assets/payungliterasi-logo.webp",
+    images: [
+      "assets/payungliterasi-logo.webp",
+      "assets/payungliterasi-doc1.webp",
+      "assets/payungliterasi-doc2.webp",
+      "assets/payungliterasi-doc3.webp"
+    ],
     summary:
       "Produksi konten video pendek vertikal untuk kanal Payung Literasi di YouTube, Instagram, dan TikTok dengan ritme potongan yang nyaman diikuti penonton.",
     highlights: [
       "Diedit secara manual di Filmora agar tempo visual dan teks lebih natural.",
-      "Sebelumnya turut mengeksplorasi alur animasi paper-cutout 2D dengan Remotion, ffmpeg, dan Whisper."
+      "Diedit dengan gaya visual yang santai dan enak di tonton, yang tujuannya membuat penonton bisa menonton sampai akhir",
+      "Clip edukasi dari podcast berjam-jam yang di potong untuk menyampaikan suatu informasi yag singkat."
     ],
     tools: ["CapCut", "Canva", "Filmora 13"],
-    link: ""
-  }, */
+    link: "https://youtube.com/shorts/-Z4WCkUDl5Y?feature=share"
+  },
   
   {
     id: "smart-detector-esp32",
@@ -200,6 +207,7 @@ const PROJECTS = [
     role: "Hardware Prototyping",
     image: "assets/smart-prototipe.webp",
     images: [
+      "assets/smart-prototipe.webp",
       "assets/smart-doc1.webp",
       "assets/smart-doc2.webp",
       "assets/smart-doc3.webp",
@@ -210,10 +218,11 @@ const PROJECTS = [
       "mengikuti lomba di UNMUL pada tahun 2024/2025 dengan 2 guru pembimbing, dan berhasil mendapatkan juara 1 tingkan Provonsi Kaltim, dengan merakit sebuah alat pendeteksi asap pintar yang terhunung dengan telegram secara realtime.",
     highlights: [
       "Diprogram menggunakan Arduino IDE dan diuji secara langsung.",
-      "Konsep yang sederhana, dan pemecah masalah di sebuah sekolah yang di dalam kamar mandinya tidak terdapat cctv."
+      "Konsep sederhana yang bisa membawa perubahan",
+      "bisa menjadi solusi kecil yang efektif untuk rumah atau warung"
     ],
     tools: ["ESP32", "Arduino IDE"],
-    link: ""
+    link: "https://maps.app.goo.gl/EEfSbDVPENzwcaGi6"
   }
 
   /* =======================================================
@@ -245,12 +254,12 @@ const PROJECTS = [
 const GALLERY = [
    {
     image: "assets/galeri-event.webp",
-    caption: "Dokumentasi Event Di Sekolah"
+    caption: "Dokumentasi Event"
   },
  
   {
     image: "assets/galeri-esp32.webp",
-    caption: "Eksperimen Perakitan ESP32-S3"
+    caption: "Eksperimen Menggunakan ESP32-S3"
   },
   {
     image: "assets/galeri-parfum.webp",
@@ -258,7 +267,7 @@ const GALLERY = [
   },
   {
     image: "assets/galeri-desain.webp",
-    caption: "Proses Desain & Penyusunan Layout"
+    caption: "Proses Desain"
   }
 ];
 
