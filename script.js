@@ -158,9 +158,7 @@
       .join("");
 
     const year = new Date().getFullYear();
-    els.footerCopy.textContent = `© ${year} ${PROFILE.fullName} (${PROFILE.nickname}) — ${PROFILE.location}, Kalimantan Timur.`;
-    els.footerEmail.href = `mailto:${PROFILE.email}`;
-    els.footerEmail.textContent = PROFILE.email;
+    els.footerCopy.textContent = `© ${year} ${PROFILE.fullName} | Graphic Design & Tech Enthusiast`;
   }
 
   function buildFilterDropdown(type, prefix, items, currentValue, allLabel) {
@@ -296,19 +294,24 @@ function renderFilters() {
   }
 
   function renderGallery() {
-    els.galleryTrack.innerHTML = GALLERY.map(
-      (item) => `
-        <figure class="gallery-item">
-          <div class="gallery-media">
-            ${buildMediaMarkup(item.image, item.caption, "Galeri", "", item.caption, true)}
-          </div>
-          <figcaption class="gallery-caption">${escapeHTML(item.caption)}</figcaption>
-        </figure>
-      `
-    ).join("");
+  els.galleryTrack.innerHTML = GALLERY.map((item) => {
+    const caption = (item.caption || "").trim();
+    const captionHTML = caption
+      ? `<figcaption class="gallery-caption">${escapeHTML(caption)}</figcaption>`
+      : "";
 
-    els.galleryTrack.querySelectorAll(".gallery-media").forEach(bindFallback);
-  }
+    return `
+      <figure class="gallery-item">
+        <div class="gallery-media">
+          ${buildMediaMarkup(item.image, caption, "Galeri", "", caption, true)}
+        </div>
+        ${captionHTML}
+      </figure>
+    `;
+  }).join("");
+
+  els.galleryTrack.querySelectorAll(".gallery-media").forEach(bindFallback);
+}
 
   function renderExperiences() {
     els.experienceList.innerHTML = EXPERIENCES.map(
@@ -461,10 +464,11 @@ function initModalSlider(container, total) {
 
     els.modalTools.innerHTML = project.tools.map((t) => `<span class="tool-chip">${escapeHTML(t)}</span>`).join("");
 
-    if (project.link) {
+  if (project.link) {
+      const linkLabel = (project.linkLabel && project.linkLabel.trim()) || "Buka Tautan Proyek";
       els.modalLinkWrap.innerHTML = `
-        <a class="btn btn-primary" href="${escapeHTML(project.link)}" target="_blank" rel="noopener noreferrer">
-          Buka Tautan Proyek &nearr;
+        <a class="btn btn-primary modal-link-btn" href="${escapeHTML(project.link)}" target="_blank" rel="noopener noreferrer">
+          ${escapeHTML(linkLabel)} &nearr;
         </a>
       `;
       els.modalLinkWrap.hidden = false;

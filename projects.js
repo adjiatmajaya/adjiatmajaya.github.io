@@ -59,7 +59,8 @@ const PROJECTS = [
 	  "Mensetup livestriming di OBS dan di siarkan secara realtime."
     ],
     tools: ["Ashley", "Baretone"],
-    link: "https://maps.app.goo.gl/V9cRAefrKucVcTXd7"
+    link: "https://maps.app.goo.gl/V9cRAefrKucVcTXd7",
+    linkLabel: "G.Maps BPSDM"
   },
 
   {
@@ -82,7 +83,8 @@ const PROJECTS = [
       "Perencanaan transisi botol dari 50ml menuju botol Lacoste 30ml dengan sumber bibit offline."
     ],
     tools: ["Affinity", "Canva", "Lightroom"],
-    link: "https://www.instagram.com/re.prfum/"
+    link: "https://www.instagram.com/re.prfum/",
+    linkLabel: "IG Ofcl RE Parfum"
   },
   {
     id: "logo-toko-plastik-bayujaya",
@@ -106,7 +108,8 @@ const PROJECTS = [
       "Mengutamakan keterbacaan huruf dari jarak jauh dengan karakter tidak pasaran."
     ],
     tools: ["Affinity", "Canva"],
-    link: "https://maps.app.goo.gl/zaGRFTLoSmAXRNvm9"
+    link: "https://maps.app.goo.gl/zaGRFTLoSmAXRNvm9",
+    linkLabel: "G.Maps Toko Plastik"
   },
   
   {
@@ -128,7 +131,8 @@ const PROJECTS = [
       "Penyelarasan kontras teks utama dan subteks agar tidak terkesan berlebihan."
     ],
     tools: ["Affinity", "Canva"],
-    link: "https://www.instagram.com/elevonthegrass"
+    link: "https://www.instagram.com/elevonthegrass",
+    linkLabel: "IG Kelas XI-E"
   },
   {
     id: "liwoku-pkwu",
@@ -172,7 +176,8 @@ const PROJECTS = [
       "Sigap melakukan troubleshooting teknis di lapangan, seperti mengatasi feedback, gangguan mikrofon, dan kendala jalur kabel."
     ],
     tools: ["Quween Speaker", "Baretone", "Ashley"],
-    link: ""
+    link: "https://www.instagram.com/infosmasix.smd",
+    linkLabel: "IG SMA Negeri 6 Samarinda"
   },
   
   {
@@ -196,7 +201,8 @@ const PROJECTS = [
       "Clip edukasi dari podcast berjam-jam yang di potong untuk menyampaikan suatu informasi yag singkat."
     ],
     tools: ["CapCut", "Canva", "Filmora 13"],
-    link: "https://youtube.com/shorts/-Z4WCkUDl5Y?feature=share"
+    link: "https://youtube.com/shorts/-Z4WCkUDl5Y?feature=share",
+    linkLabel: "Channel YT Payung Literasi"
   },
   
   {
@@ -215,14 +221,15 @@ const PROJECTS = [
       "assets/smart-doc5.webp",
     ],
     summary:
-      "mengikuti lomba di UNMUL pada tahun 2024/2025 dengan 2 guru pembimbing, dan berhasil mendapatkan juara 1 tingkan Provonsi Kaltim, dengan merakit sebuah alat pendeteksi asap pintar yang terhunung dengan telegram secara realtime.",
+      "Mengikuti lomba di UNMUL pada tahun /2025 dengan 2 guru pembimbing, dan berhasil mendapatkan juara 1 tingkan Provonsi Kaltim, dengan merakit sebuah alat pendeteksi asap pintar yang terhubung dengan telegram secara realtime.",
     highlights: [
       "Diprogram menggunakan Arduino IDE dan diuji secara langsung.",
       "Konsep sederhana yang bisa membawa perubahan",
       "bisa menjadi solusi kecil yang efektif untuk rumah atau warung"
     ],
     tools: ["ESP32", "Arduino IDE"],
-    link: "https://maps.app.goo.gl/EEfSbDVPENzwcaGi6"
+    link: "https://maps.app.goo.gl/EEfSbDVPENzwcaGi6",
+    linkLabel: "G.Maps UNMUL"
   }
 
   /* =======================================================
@@ -254,20 +261,20 @@ const PROJECTS = [
 const GALLERY = [
    {
     image: "assets/galeri-event.webp",
-    caption: "Dokumentasi Event"
+    /* caption: "Dokumentasi Event" */
   },
  
   {
     image: "assets/galeri-esp32.webp",
-    caption: "Eksperimen Menggunakan ESP32-S3"
+    /* caption: "Eksperimen Menggunakan ESP32-S3" */
   },
   {
     image: "assets/galeri-parfum.webp",
-    caption: "Pengembangan Produk RE PARFUM"
+    /* caption: "Pengembangan Produk RE PARFUM" */
   },
   {
     image: "assets/galeri-desain.webp",
-    caption: "Proses Desain"
+    /* caption: "Proses Desain" */
   }
 ];
 
