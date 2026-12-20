@@ -118,7 +118,7 @@ const PROJECTS = [
     image: "assets/jersey-logo.webp",
     images: [
       "assets/jersey-logo.webp",
-      "assets/jersey-Kiper.webp",
+      "assets/jersey-kiper.webp",
       "assets/jersey-pemain.webp"
     ],
     summary:
@@ -153,7 +153,7 @@ const PROJECTS = [
   },
   {
     id: "sound-engineering",
-    year: "2025",
+    year: "2025 - 2026",
     category: "Media",
     title: "Sound Engineering",
     role: "Mixing Audio Live Event",
