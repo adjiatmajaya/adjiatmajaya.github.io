@@ -42,6 +42,10 @@ adjiatmajaya.github.io/
 - **Google Fonts** — [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans)
 - **GitHub Pages** — hosting statis
 
+## Kredit
+
+Dibuat oleh **Muhamad Adji Atmajaya** — © 2026 Muhamad Adji Atmajaya | Graphic Design & Tech Enthusiast
+
 <!-- ## Kontak
 
 - **GitHub:** [github.com/adjiatmajaya](https://github.com/adjiatmajaya)
