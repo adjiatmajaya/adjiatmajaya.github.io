@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tools — M. Adji Atmajaya (Jaya)</title>
+  <meta name="description" content="Kumpulan tools web buatan M. Adji Atmajaya (Jaya) untuk membantu produksi konten dan produktivitas kreatif.">
+  <link rel="icon" type="image/png" href="assets/logo-jaya-icon.png">
+
+  <!-- Pakai font & stylesheet yang sama dengan index.html agar konsisten -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header sama seperti halaman utama, tapi link diarahkan kembali ke index.html -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand-name" href="index.html">M. Adji Atmajaya</a>
+
+      <a class="brand-emblem" href="index.html" aria-label="Logo Jaya">
+        <img src="assets/logo-jaya-icon.png" alt="Logo Jaya">
+      </a>
+
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a href="index.html#top">Beranda</a>
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#karya">Karya</a>
+        <a href="index.html#galeri">Galeri</a>
+        <a href="index.html#pengalaman">Pengalaman</a>
+        <a href="tools.html" class="is-active" aria-current="page">Tools</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container tools-page">
+    <!-- Judul & penjelasan singkat halaman Tools -->
+    <section class="tools-header">
+      <a class="tools-back" href="index.html">← Kembali ke Portofolio</a>
+      <h1>Tools &amp; Eksperimen</h1>
+      <p>
+        Kumpulan web tool sederhana yang saya buat untuk mempermudah alur kerja kreatif,
+        pembuatan konten, dan eksperimen teknologi sehari-hari.
+      </p>
+    </section>
+
+    <!-- Daftar kartu tool (gampang ditambah ke depannya) -->
+    <section class="tools-grid" aria-label="Daftar tools">
+      <article class="tool-card">
+        <div class="tool-card-top">
+          <span class="tool-badge">Social Media</span>
+          <span class="tool-status">Aktif</span>
+        </div>
+
+        <h2 class="tool-title">Hook &amp; Caption Generator</h2>
+        <p class="tool-desc">
+          Membantu membuat kalimat pembuka (<em>hook</em>) yang menarik perhatian dan caption
+          siap pakai untuk konten media sosial dengan lebih cepat.
+        </p>
+
+        <ul class="tool-features">
+          <li>Cocok untuk kreator, UMKM, dan tim dokumentasi/OSIS</li>
+          <li>Menghemat waktu saat merangkai ide caption</li>
+          <li>Berjalan langsung di browser tanpa instalasi</li>
+        </ul>
+
+        <div class="tool-actions">
+          <!-- target="_blank" membuka tool di tab baru; rel="noopener noreferrer" untuk keamanan -->
+          <a
+            class="btn btn-primary"
+            href="https://adjiatmajaya.github.io/caption-agent/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buka Tool ↗
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
