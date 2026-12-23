@@ -4,7 +4,7 @@ Gunakan panduan ini sebagai aturan mutlak setiap kali berinteraksi di dalam work
 
 ## 1. Tentang Saya
 - **Nama:** Jaya (Muhamad Adji Atmajaya) — pelajar kelas 11 (jurusan IPAS) dengan minat besar di desain grafis, fotografi/video editing, dan pengembangan web.
-- **Latar Belakang Teknis:** Sudah berhasil membuat dan mempublikasikan web statis portofolio (`adjiatmajaya.github.io`) menggunakan HTML, CSS, JavaScript, dan GitHub Pages.
+- **Latar Belakang Teknis:** Sudah berhasil membuat dan mempublikasikan web statis portofolio (`https://adjiatmajaya.github.io`) menggunakan HTML, CSS, JavaScript, dan GitHub Pages.
 - **Tujuan Jangka Panjang:** Memahami logika pemrograman secara bertahap sebagai fondasi menuju *Full Stack Developer* (dan studi Ilmu Komputer).
 - **Preferensi Visual:** Menyukai tampilan bersih, minimalis, *dark mode* modern dengan *negative space* yang lega, tipografi rapi (seperti font *sans-serif* modern atau *monospace* untuk kode), serta hindari template yang penuh sesak.
 
@@ -25,6 +25,7 @@ Gunakan panduan ini sebagai aturan mutlak setiap kali berinteraksi di dalam work
 ## 4. Lingkungan Kerja & Hemat Kuota
 - **Editor:** Google Antigravity (dipakai seperti VS Code biasa) dengan preview lokal di browser.
 - **Tech Stack Default:** HTML, CSS, dan JavaScript murni (*vanilla JS*) — hindari menyarankan *framework* berat (seperti React, Vue, atau Tailwind) kecuali saya yang memintanya.
+- **Aset Ringan (CDN Only):** Utamakan penggunaan link CDN untuk ikon, font, dan gambar agar repositori tetap ringan dan cepat dimuat.
 - **Efisiensi:** Jawab secukupnya sesuai file atau baris kode yang saya tanyakan saja, tanpa membaca ulang seluruh proyek jika tidak diperlukan.
 
 ## 5. Palet Warna & Tipografi Kesukaan (Default CSS)
@@ -37,3 +38,38 @@ Gunakan tema **Midnight Navy & Teal (*dark mode*)** sesuai ciri khas website por
 - **Aksen / Tombol / Highlight:** `#26b5a5` (Teal/cyan khas portofolio; hover `#38ccb8`, teks di atas tombol `#061b1c`)
 - **Border:** `#203142` (Garis pinggir navy halus)
 - **Aturan Desain:** Selalu definisikan warna di dalam `:root` CSS variables agar mudah diubah, gunakan *border-radius* yang halus, dan beri ruang kosong (*padding/gap*) yang lega.
+
+## 6. Ciri Khas Header & Footer (Konsistensi Branding Portofolio)
+Setiap proyek website atau web tools baru wajib menggunakan struktur header dan footer yang selaras dengan portofolio utama (`https://adjiatmajaya.github.io`) agar mudah dikenali sebagai karya saya:
+
+### Header / Navbar
+- Layout **3 bagian sejajar horizontal** (`flexbox` / `grid`) dengan background gelap dan garis bawah (*border-bottom*) tipis:
+  - **Kiri:** Teks nama `Muhamad Adji Atmajaya` (tebal, warna aksen teal/hijau-toska cerah agar menonjol).
+  - **Tengah:** Logo monogram inisial `j` menggunakan link CDN resmi:
+    - **URL Logo Tengah (CDN):** `https://adjiatmajaya.github.io/assets/logo-jaya-icon.png`
+  - **Kanan:** Menu navigasi horizontal yang bersih (`Beranda`, `Tentang`, `Karya`, `Galeri`, `Pengalaman`, `Tools` — untuk proyek web tools mandiri, link dapat diarahkan kembali ke portofolio utama `https://adjiatmajaya.github.io` atau dilengkapi menu internal tools seperti `Panduan`).
+
+### Footer
+- Dipisahkan oleh garis horizontal tipis (*border-top*) di bagian atas footer.
+- **Teks rata tengah:** `© 2026 Muhamad Adji Atmajaya | Graphic Design & Tech Enthusiast`
+- **Tombol Back to Top:** Tombol bulat mengambang (*floating action button*) di pojok kanan bawah berwarna aksen teal/hijau-toska cerah dengan ikon panah ke atas (`↑`) untuk kembali ke atas halaman dengan halus (*smooth scroll*).
+
+## 7. Standar README.md & Privasi GitHub (.gitignore)
+
+### Pembuatan README.md Otomatis
+Setiap kali sebuah proyek **dinyatakan selesai**, wajib langsung buatkan isi file `README.md` siap pakai untuk di-upload ke GitHub dengan ketentuan:
+- **100% Faktual (Dilarang Mengarang):** Tulis hanya fitur, file, teknologi, dan cara kerja yang **benar-benar ada** di dalam kode proyek tersebut. Jangan menambahkan fitur fiktif yang tidak dibuat.
+- **Struktur Standar:** Gunakan urutan bagian yang rapi dan konsisten:
+  1. `# Nama Proyek` — deskripsi singkat fungsi utama web/tools.
+  2. `## Fitur` — daftar poin fitur yang benar-benar ada di aplikasi.
+  3. `## Struktur File` — diagram pohon folder proyek dan penjelasan singkat fungsi tiap file (tanpa mencantumkan `SKILL.md`).
+  4. `## Cara Pakai` — langkah penggunaan bernomor yang mudah diikuti pemula/orang awam.
+  5. `## Teknologi` — daftar HTML/CSS/JS, Web API (`localStorage`, dll.), dan link CDN yang dipakai.
+  6. `## Catatan Keamanan & Penyimpanan` — jelaskan di mana data disimpan (misalnya lokal di `localStorage`) dan apakah ada backend/API key.
+  7. `## Kredit` — `Dibuat oleh **Muhamad Adji Atmajaya** — © 2026 Muhamad Adji Atmajaya | Graphic Design & Tech Enthusiast`
+
+### Larangan Upload SKILL.md ke GitHub
+- File `SKILL.md` bersifat pribadi untuk panduan belajar lokal dan **TIDAK BOLEH ikut ter-upload ke repositori GitHub**.
+- Setiap kali proyek akan di-push ke GitHub, ingatkan dan pastikan ada file `.gitignore` di dalam folder proyek yang berisi:
+  ```gitignore
+  SKILL.md
